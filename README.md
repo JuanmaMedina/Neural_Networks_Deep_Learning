@@ -55,9 +55,3 @@ Open the notebook you want to explore and run its cells in order. The image-clas
 ## Scope and reproducibility
 
 These notebooks are educational examples rather than a packaged Python library. They do not include a shared command-line interface, automated test suite, or pinned software environment. Record the Python and package versions used if you need to reproduce a particular result.
-
-## Citation and license
-
-No associated publication or citation is identified in the repository files. Add the relevant citation if these notebooks support a publication or course project.
-
-The repository does not include a `LICENSE` file, so reuse and redistribution terms are unspecified. Add a license that reflects the authors’ intent before inviting reuse.
